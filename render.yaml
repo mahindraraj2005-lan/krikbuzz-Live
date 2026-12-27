@@ -19,6 +19,12 @@ services:
         value: groq
       - key: AI_API_KEY
         sync: false
+      - key: ADMIN_NAME
+        sync: false
+      - key: ADMIN_EMAIL
+        sync: false
+      - key: ADMIN_PASSWORD
+        sync: false
       - key: DATABASE_URL
         sync: false
       - key: REDIS_URL

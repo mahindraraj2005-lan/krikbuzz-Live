@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="Mumbai Thunder emblem">
+  <defs>
+    <linearGradient id="mtShieldBg" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#312E81"/>
+      <stop offset="55%" stop-color="#1E1B4B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="mtTrim" x1="12" y1="6" x2="52" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FBBF24"/>
+      <stop offset="55%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#EA580C"/>
+    </linearGradient>
+    <linearGradient id="mtBolt" x1="25" y1="12" x2="39" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FEF08A"/>
+      <stop offset="50%" stop-color="#FBBF24"/>
+      <stop offset="100%" stop-color="#F97316"/>
+    </linearGradient>
+  </defs>
+  <!-- Hexagonal Storm Crest -->
+  <path d="M32 4L54 14V35C54 46.8 43.8 55.2 32 60C20.2 55.2 10 46.8 10 35V14L32 4Z" fill="url(#mtShieldBg)" stroke="url(#mtTrim)" stroke-width="2.4"/>
+  <!-- Inner storm ring -->
+  <circle cx="32" cy="30" r="15.5" stroke="rgba(251,191,36,0.28)" stroke-width="1.2" stroke-dasharray="3 2"/>
+  <!-- Coastal wave bars bottom -->
+  <path d="M18 42C21.5 39.5 25 39.5 28.5 42C32 44.5 35.5 44.5 39 42C41.5 40.3 44 40.3 46 41.5" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round" opacity="0.85"/>
+  <!-- Crown thunderbolt -->
+  <path d="M35.5 11.5L22.5 30.5H31.5L27.5 45.5L42 26H33L35.5 11.5Z" fill="url(#mtBolt)" stroke="#1E1B4B" stroke-width="1.1" stroke-linejoin="round"/>
+  <!-- Monogram base -->
+  <text x="32" y="53" text-anchor="middle" fill="#FDE68A" font-family="Inter, Segoe UI, sans-serif" font-size="7.5" font-weight="800" letter-spacing="1.2">MT</text>
+</svg>
